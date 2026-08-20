@@ -1,40 +1,101 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Geospatial Insight Services
+
+Geospatial Insight Services Pvt. Ltd. is a Next.js website for a Kathmandu-based geospatial research and surveying company in Nepal. The site presents field-validated geospatial services, open mapping work, selected projects, and open datasets.
+
+## Website
+
+The site is available locally at:
+
+```text
+http://localhost:3000
+```
+
+The homepage introduces the company and its core work:
+
+- Community geospatial data and OpenStreetMap contribution
+- Disaster-risk research, including GLOF, flood, landslide, and drought analysis
+- UAV, LiDAR, SLAM, and GNSS field surveys
+- Urban and municipal GIS
+- Technical proposals and bid support
+- Community research engagement with OpenStreetMap, HOT, YouthMappers, and related partners
+
+## Routes
+
+| Route | Purpose |
+| --- | --- |
+| `/` | Company homepage, focus areas, open mapping programme, project previews, open-data links, and contact CTA |
+| `/projects` | Filterable project portfolio with grid and schematic map views |
+| `/glacial-lake-downloader` | Interactive Solukhumbu glacial lake dataset browser and exporter |
+| `/license` | CC BY 4.0 terms, attribution guidance, citation, and licence download |
+
+## Glacial Lake Dataset
+
+The downloader presents ten monitored lakes in Solukhumbu across three epochs:
+
+- 1992
+- 2015
+- 2022
+
+Available filters include lake type, elevation band, and growth since 1992. Selected records can be exported as GeoJSON or CSV. The dataset metadata identifies EPSG:32645 and CC BY 4.0 licensing.
+
+The values currently displayed in the downloader are marked as sample values and should be replaced with the published table before production release.
+
+## Technology
+
+- Next.js 16 with the App Router
+- React 19
+- TypeScript
+- CSS with the site-specific visual system and responsive layouts
+- Sora, Karla, and Space Mono typography
+- Client Components for project filtering, dataset filtering/export, mobile navigation, and licence actions
 
 ## Getting Started
 
-First, run the development server:
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) in a browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Commands
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run lint    # Run ESLint
+npm run build   # Create a production build
+npm run start   # Start the production server
+```
 
-## Learn More
+## Project Structure
 
-To learn more about Next.js, take a look at the following resources:
+```text
+app/
+	page.tsx                         Homepage
+	projects/page.tsx                Project portfolio route
+	glacial-lake-downloader/page.tsx Dataset downloader route
+	license/page.tsx                 Licence route
+	layout.tsx                       Root metadata and shared site shell
+	globals.css                      Site-wide styles
+components/
+	site-chrome.tsx                  Header, navigation, and footer
+	inner-banner.tsx                 Shared inner-page banner
+	projects-explorer.tsx            Project filters and map view
+	downloader.tsx                   Lake filters and export controls
+	license-panel.tsx                Licence download and citation actions
+lib/data.ts                        Glacial lake dataset model and values
+public/gis-logo.png                Company logo
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Contact Details Shown on the Website
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
-# geospatialinsight
-# Geospatialinsight
-# Geospatialinsight
-# Geospatialinsight
+- Kathmandu Metropolitan City, Nepal
+- `+977 9846789573`
+- `+977 9867882278`
+- `geospatialservices.gis@gmail.com`
