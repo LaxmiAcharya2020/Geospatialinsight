@@ -1,69 +1,14 @@
-import Image from "next/image";
+import Link from "next/link";
 
 export default function Home() {
-  return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert h-5 w-[100px]"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the{" "}
-            <code className="rounded bg-black/[.06] px-1.5 py-0.5 font-mono text-[0.9em] dark:bg-white/[.08]">
-              page.tsx
-            </code>{" "}
-            file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
-        </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert h-[14px] w-4"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={14}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
-    </div>
-  );
+  return <main>
+    <section className="hero"><div className="hero-art"><svg viewBox="0 0 1400 620" preserveAspectRatio="xMidYMid slice"><g stroke="#7DC242" fill="none" strokeWidth="1" opacity=".55"><path d="M-20 120C160 60 320 180 500 130S840 20 1020 90s280 40 420 10"/><path d="M-20 200C160 140 330 262 510 212S850 100 1030 172s270 40 410 8"/><path d="M-20 286C160 226 340 348 520 298S860 186 1040 258s260 40 400 6"/><path d="M-20 372C160 312 350 434 530 384S870 272 1050 344s250 40 390 4"/><path d="M-20 458C160 398 360 520 540 470S880 358 1060 430s240 40 380 2"/></g><g fill="#E5127D"><circle cx="330" cy="253" r="5"/><circle cx="700" cy="228" r="5"/><circle cx="1040" cy="258" r="5"/></g></svg></div><div className="wrap"><p className="motto">Open data · Verified on the ground</p><h1>Geospatial evidence Nepal&apos;s decisions can <em>actually rest on.</em></h1><p className="hero-sub">We combine open mapping and community-generated data with UAV, LiDAR and GNSS field validation — so hazard maps, base maps and inventories arrive with their accuracy stated, not assumed.</p><div className="hero-acts"><Link className="btn btn--lime" href="#open-mapping">Open mapping programme</Link><Link className="btn btn--ghost-d" href="/projects">View our projects</Link></div><div className="hero-tags"><span>Disaster-risk research</span><span>Open mapping</span><span>UAV &amp; LiDAR survey</span><span>Urban &amp; municipal GIS</span><span>Proposal &amp; bid support</span></div></div></section>
+    <div className="wrap stats-lift"><div className="stats"><div><b>10</b><span>Glacial lakes monitored</span></div><div><b>1992–2022</b><span>Change-detection record</span></div><div><b>35 km</b><span>Highway surveyed by SLAM</span></div><div><b>5</b><span>Specialists on the core team</span></div></div></div>
+    <section className="sec" id="focus"><div className="wrap"><div className="sec-head"><p className="eyebrow">Focus areas</p><h2>What we are built to do.</h2><p className="lede">Five service lines, one method: collect openly, verify in the field, hand over with the numbers attached.</p></div><div className="grid g3">{[["Open mapping","Community geospatial data","OSM building, road and amenity data for under-mapped districts, produced with university chapters and cleaned to a usable export."],["Research","Disaster-risk analysis","GLOF, flood, landslide and drought studies — change detection, hazard mapping and exposure assessment written to publication standard."],["Field","UAV, LiDAR & GNSS survey","Drone photogrammetry, handheld SLAM scanning and RTK control — the ground truth that turns a remote dataset into evidence."],["Planning","Urban & municipal GIS","Base maps, land-use layers and infrastructure inventories that a ward or municipal office can maintain after we hand them over."],["Advisory","Proposals & technical bids","Methodology design, budgeting and technical bid preparation for consultancies and NGOs competing for geospatial work."],["Backed by","Core Surveying & Mapping","Our parent company supplies survey equipment, field logistics and crew, so a project can move from desk to site without subcontracting."]].map(([k,t,d])=><article className="card" key={t}><div className="ico" style={{background:"rgba(14,158,134,.12)"}}><svg viewBox="0 0 24 24" fill="none" stroke="#0E9E86" strokeWidth="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18"/></svg></div><span className="kicker">{k}</span><h3>{t}</h3><p>{d}</p></article>)}</div></div></section>
+    <section className="sec dark" id="open-mapping"><div className="wrap"><div className="sec-head"><p className="eyebrow">Open mapping &amp; community research engagement</p><h2>We build the map with the people who live on it.</h2><p className="lede">Engagement with the open mapping ecosystem is a core part of our research and community-data strategy — it is how we build local capacity, and it is our route into humanitarian and development-sector partnerships.</p></div><div className="om-grid"><article className="om"><p className="n">01 — Contribution</p><h3>OpenStreetMap for Nepal</h3><p>Contribution and data-quality improvement across Nepal, concentrated where the map is thinnest and the risk is highest.</p><ul><li>Under-mapped and disaster-prone districts first</li><li>Geometry correction, attribute completion, conflation</li><li>Everything contributed back to OSM, not held privately</li></ul></article><article className="om"><p className="n">02 — Partnership</p><h3>HOT &amp; Open Mapping Hub, Asia-Pacific</h3><p>Collaboration and partnership-building with the Humanitarian OpenStreetMap Team and its regional hub.</p><ul><li>Community mapping campaigns and Tasking Manager projects</li><li>Validation support for remotely mapped tasks</li><li>Field data collection where remote tracing cannot reach</li></ul></article><article className="om"><p className="n">03 — Capacity</p><h3>YouthMappers university chapters</h3><p>Engagement with YouthMappers-aligned chapters to turn student volunteers into capable mappers.</p><ul><li>Volunteer mapping campaigns and mapathons</li><li>Training in JOSM, iD, QGIS and field survey basics</li><li>Community data generation with named student credit</li></ul></article></div><div className="om-note"><p><b>Why it sits at the centre, not the edge.</b> Volunteer-mapped data is abundant and free; verified data is scarce and fundable. Running the campaign ourselves means we know exactly how each feature was drawn.</p><Link className="btn btn--lime" href="#contact">Run a mapathon with us</Link></div><div className="partners"><span>OpenStreetMap</span><span>HOT — Humanitarian OpenStreetMap Team</span><span>YouthMappers</span><span>ICIMOD</span><span>NAST</span></div></div></section>
+    <section className="sec" id="method"><div className="wrap"><div className="sec-head"><p className="eyebrow">How a project runs</p><h2>Three stages, one chain of custody.</h2></div><div className="pipe"><div className="step"><p className="n">Stage 01</p><h3>Collect openly</h3><p>Open imagery, OSM extracts and community campaigns build the first pass. Cheap, fast, and transparent about where every feature came from.</p></div><div className="step"><p className="n">Stage 02</p><h3>Verify on site</h3><p>UAV flights, SLAM scanning and GNSS control points test the first pass against the ground. Errors get corrected; attributes get recorded by someone standing there.</p></div><div className="step"><p className="n">Stage 03</p><h3>Hand over with numbers</h3><p>Deliverables ship with their coordinate system, processing steps and accuracy figures stated in plain terms.</p></div></div></div></section>
+    <section className="sec" style={{background:"var(--card)",borderBlock:"1px solid var(--line)"}}><div className="wrap"><div className="sec-head head-row" style={{maxWidth:"none"}}><div><p className="eyebrow">Portfolio</p><h2>Selected &amp; ongoing projects.</h2></div><Link className="btn btn--out" href="/projects">All projects →</Link></div><div className="grid g3"><Link className="pj" href="/glacial-lake-downloader"><div className="thumb" style={{aspectRatio:"16/10",background:"var(--deep)"}}><svg viewBox="0 0 400 250"><ellipse cx="160" cy="136" rx="54" ry="27" fill="#0E9E86" stroke="#7DC242"/><ellipse cx="290" cy="180" rx="30" ry="15" fill="#29A3DC" stroke="#7DC242"/></svg></div><div className="body"><p className="meta">Solukhumbu · Research · Open data</p><h3>Glacial lake change detection, 1992–2022</h3><p>Ten lakes, three epochs, automated boundary extraction validated against manual digitisation.</p></div></Link><Link className="pj" href="/projects#road"><div className="thumb" style={{aspectRatio:"16/10",background:"var(--deep)"}}><svg viewBox="0 0 400 250"><path d="M-10 215C90 195 130 125 200 112S330 72 420 42" stroke="#7DC242" strokeWidth="8" fill="none"/></svg></div><div className="body"><p className="meta">Mugling–Narayanghat · Highway · SLAM LiDAR</p><h3>Road corridor inventory survey</h3><p>35 km of highway assets captured on foot with handheld SLAM.</p></div></Link><Link className="pj" href="/projects#osm"><div className="thumb" style={{aspectRatio:"16/10",background:"var(--deep)"}}><svg viewBox="0 0 400 250"><path d="M0 102H400M276 0V250" stroke="#29A3DC" strokeWidth="3.5"/><rect x="120" y="126" width="48" height="34" fill="#0E9E86"/></svg></div><div className="body"><p className="meta">Bagmati · OSM / HOT · Mapathon</p><h3>Ward-level building footprint campaign</h3><p>Remote digitisation with student chapters, then a field pass.</p></div></Link></div></div></section>
+    <section className="sec" id="open-data"><div className="wrap"><div className="sec-head"><p className="eyebrow">Open data</p><h2>Two doors: the data, and the terms.</h2><p className="lede">The download tool and the licence live on separate pages on purpose.</p></div><div className="routes"><article className="route"><span className="badge">Dataset</span><h3>Glacial lake boundary downloader</h3><p>Filter ten monitored Solukhumbu lakes by type, elevation and growth rate, then export the polygons or attribute table.</p><ul><li><span>Epochs</span><span>1992 · 2015 · 2022</span></li><li><span>Formats</span><span>GeoJSON · SHP · GPKG · CSV</span></li><li><span>Projection</span><span>EPSG:32645</span></li></ul><Link className="btn" href="/glacial-lake-downloader">Open the downloader</Link></article><article className="route"><span className="badge lic">Terms</span><h3>Licence &amp; download</h3><p>Everything we publish is CC BY 4.0. Read the conditions, copy the citation, and download the licence file.</p><ul><li><span>Licence</span><span>CC BY 4.0</span></li><li><span>Commercial use</span><span>Permitted</span></li><li><span>Condition</span><span>Attribution required</span></li></ul><Link className="btn btn--out" href="/license">Read &amp; download licence</Link></article></div></div></section>
+    <section className="sec--tight" id="contact" style={{paddingBottom:"clamp(56px,7vw,104px)"}}><div className="wrap"><div className="cta"><div><p className="eyebrow">Work with us</p><h2>Tell us the extent and the question.</h2><p>Send an area of interest, what you need answered and your deadline. You will get a method, a timeline and a price.</p></div><div className="acts"><a className="btn btn--lime" href="mailto:geospatialservices.gis@gmail.com">Email the team</a><a className="btn btn--ghost-d" href="tel:+9779846789573">+977 9846789573</a></div></div></div></section>
+  </main>;
 }

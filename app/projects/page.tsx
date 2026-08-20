@@ -1,0 +1,6 @@
+import InnerBanner from "@/components/inner-banner";
+import ProjectsExplorer from "@/components/projects-explorer";
+
+export default function ProjectsPage() {
+  return <main><InnerBanner eyebrow="Our work" title="Projects mapped, flown and walked." description="Hazard research, corridor surveys, municipal base maps and open mapping campaigns — each one listed with its method, its extent and the accuracy it achieved."/><section className="sec"><div className="wrap"><div className="sec-head"><p className="eyebrow">Portfolio</p><h2>Selected &amp; ongoing projects.</h2><p className="lede">Filter by service line, or switch to the map to see where the work sits.</p></div><ProjectsExplorer/></div></section><section className="sec--tight"><div className="wrap"><div className="cta"><div><p className="eyebrow">Have a project in mind?</p><h2>Let&apos;s scope it.</h2><p>From an area of interest through to a signed-off deliverable, with the method and accuracy agreed before we start.</p></div><div className="acts"><a className="btn btn--lime" href="mailto:geospatialservices.gis@gmail.com">Start a conversation →</a></div></div></div></section></main>;
+}

@@ -1,0 +1,4 @@
+import InnerBanner from "@/components/inner-banner";
+import Downloader from "@/components/downloader";
+
+export default function DownloaderPage() { return <main><InnerBanner eyebrow="Open dataset 001" title="Glacial lake boundary downloader" description="Mapped extents for ten monitored lakes in Solukhumbu at three epochs — 1992, 2015 and 2022. Filter the list, tick what you need, choose a format. No account, no request form."/><section className="sec"><div className="wrap"><div className="sec-head"><p className="eyebrow">Select &amp; export</p><h2>Pick your lakes.</h2></div><Downloader/></div></section></main>; }

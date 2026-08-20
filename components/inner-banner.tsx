@@ -1,0 +1,5 @@
+import Link from "next/link";
+
+export default function InnerBanner({ eyebrow, title, description }: { eyebrow: string; title: string; description: string }) {
+  return <section className="banner"><div className="banner-art"><svg viewBox="0 0 1400 420" preserveAspectRatio="xMidYMid slice"><g stroke="#7DC242" fill="none" strokeWidth="1"><path d="M-20 80C160 30 320 140 500 96S840 10 1020 70s280 30 420 6"/><path d="M-20 170C160 120 330 232 510 186S850 90 1030 152s270 30 410 4"/><path d="M-20 260C160 210 340 322 520 276S860 180 1040 242s260 30 400 2"/></g></svg></div><div className="wrap"><p className="eyebrow">{eyebrow}</p><h1>{title}</h1><p className="lede">{description}</p><p className="crumb"><Link href="/">Home</Link> / <Link href="/#open-data">Open data</Link> / <span>{title}</span></p></div></section>;
+}
